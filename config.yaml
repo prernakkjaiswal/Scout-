@@ -1,0 +1,57 @@
+# Scout configuration.
+# Change these values for each client. No code change is needed.
+
+client:
+  # Replace these two with the real sender and company name.
+  name: "SOLAR PROJECT"
+  sender_name: "SOLAR PROJECT"
+  city: "Delhi"
+  # Used for web search results near the client.
+  location:
+    city: "Delhi"
+    region: "Delhi"
+    country: "IN"
+    timezone: "Asia/Kolkata"
+  offer: "Rooftop solar that cuts electricity bills, with government subsidy assistance"
+  target_businesses:
+    - Factories
+    - Warehouses
+    - Cold storage units
+    - Schools
+    - Hospitals
+    - Hotels
+    - Housing societies
+  target_areas:
+    - Okhla
+    - Narela
+    - Bawana
+    - Mayapuri
+    - Rohini
+    - Dwarka
+  leads_per_run: 20
+  email:
+    tone: "short, friendly, professional"
+    max_words: 120
+    call_to_action: "a free 15 minute site assessment"
+    subject_style: "short and specific, 3 to 8 words"
+
+scoring:
+  # Only leads with this score or higher get an email draft.
+  min_score_for_email: 7
+  # When facts are missing, use this confidence and this note. Never guess.
+  low_confidence: "low"
+  low_confidence_note: "need human check"
+  # Scout adds the points and gives a one-line reason for the total.
+  rulebook:
+    - criterion: "Roof size signals (1 to 4 points)"
+      guidance: "Large flat roof that can hold solar panels. Look for signs like a big factory or warehouse shed, photos, listing text, or a large building size."
+    - criterion: "Likely power usage (1 to 4 points)"
+      guidance: "High day-time electricity use. Cold storage, factories with machines, hospitals, hotels, schools and housing societies usually score high."
+    - criterion: "Target area match (1 to 2 points)"
+      guidance: "2 points if the business is in a listed target area. 1 point if it is in Delhi but near a target area. 0 points if it is outside Delhi."
+
+limits:
+  # Maximum number of agent turns (AI calls) in one run.
+  max_agent_turns: 120
+  # Maximum number of pages Scout may read for one lead website.
+  max_pages_per_lead: 3

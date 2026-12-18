@@ -1,0 +1,6 @@
+openai-agents[litellm]>=0.27.0
+PyYAML>=6.0
+python-dotenv>=1.0
+gspread>=6.2.0
+requests>=2.31
+beautifulsoup4>=4.12
